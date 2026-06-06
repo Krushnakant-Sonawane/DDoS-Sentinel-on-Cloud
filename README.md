@@ -215,14 +215,6 @@ Project Guide & Mentor
 
 ---
 
-## Special Acknowledgement
-
-### Prof. Swapnil Wagmare
-
-For valuable support, guidance and motivation throughout the project development lifecycle.
-
----
-
 ## Future Enhancements
 
 * Advanced AI Models
@@ -247,4 +239,3 @@ Academic Year: 2025–2026
 ## License
 
 This project is developed for academic and educational purposes.
-This README will look like a serious cloud security project and is strong for DevOps, Cloud, AWS, and Cybersecurity roles. 🚀
